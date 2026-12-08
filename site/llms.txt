@@ -1,0 +1,29 @@
+# Jonathan Horst
+
+> Jonathan Horst is a Central Colorado–based senior product designer and Webflow developer. For 11+ years he has helped brands — from high-end e-commerce to emerging web3 platforms — build customer-centric digital products and websites, working through research, strategy, UX and UI design, prototyping, user testing and Webflow development.
+
+Independent designer and consultant since 2015. Philosophy: "less but better" — distill a product to its essence so customers understand, adopt and keep using it. Contact: info@jonathanhorst.co.
+
+## About
+
+- [About Jonathan Horst](https://jonathanhorst.co/about): background, services, philosophy and process
+
+## Case studies
+
+- [Obscura – Increasing sales for a web3 platform](https://jonathanhorst.co/work/obscura): strategy, branding, design system and product design for a web3 photography organization; $1.2M+ delivered to artists, Dec 2021 – May 2022
+- [BLDWN – Increasing revenue with a customer-centric update](https://jonathanhorst.co/work/bldwn-increasing-revenue-by-a-customer-centric-update): research, conversion optimization, UX/UI and development for a modern American fashion brand (2015)
+- [BLDWN – Alleviating customer concerns and mitigating returns](https://jonathanhorst.co/work/bldwn-alleviating-customer-concerns-and-mitigating-returns): an interactive women’s denim fit guide (2017)
+- [Interact Brands – Attracting the next generation of clients](https://jonathanhorst.co/work/interact-brands): UX/UI, prototyping and Webflow development of a design studio’s portfolio site (2022)
+- [Crossroads Studio – Relaunching a loved creative hub](https://jonathanhorst.co/work/crossroads-studio): brand and website relaunch for a Kansas City photo and video studio (2021)
+- [Faire – A minimalist e-commerce experience](https://jonathanhorst.co/work/faire): strategy, branding and UX/UI for a curated marketplace of Midwest artists and designers (2016)
+- [Swirl Wine – Launching a direct-to-consumer wine brand](https://jonathanhorst.co/work/swirl-wine): UX/UI, Webflow development and headless e-commerce for a craft canned wine brand (2021)
+- [Parch – Building hype and organic community engagement](https://jonathanhorst.co/work/parch): a Webflow launch landing page for a non-alcoholic spirits brand (2021)
+- [Mark’s Off Madison – Launching a restaurant during a global pandemic](https://jonathanhorst.co/work/marks-off-madison): website for a new restaurant and bagel bakery (2020)
+- [Jazz Kitchen – A modern digital experience for a restaurant](https://jonathanhorst.co/work/jazz-a-louisiana-kitchen): website and online menus for a New Orleans–style restaurant (2019)
+- [Air Jordan Archive – Telling the story of a loved product](https://jonathanhorst.co/work/air-jordan-archive): an interactive year-by-year archive of Air Jordan sneakers (2018)
+- [The Cause Conference – Connecting an event with guests](https://jonathanhorst.co/work/the-cause-conference): a conference website designed and built in one week (2018)
+
+## Optional
+
+- [All work](https://jonathanhorst.co/work)
+- [Project archive](https://jonathanhorst.co/archive)

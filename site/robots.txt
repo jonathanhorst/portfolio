@@ -1,0 +1,7 @@
+# Search engines and AI answer engines may index and cite this site; AI model training is not allowed.
+# Content signals: https://contentsignals.org
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://jonathanhorst.co/sitemap.xml
